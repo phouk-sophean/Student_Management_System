@@ -1,0 +1,138 @@
+/* Sidebar */
+.sidebar {
+    width: 250px;
+    background: linear-gradient(180deg, #1a2634 0%, #101822 100%);
+    color: white;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    z-index: 1000;
+    overflow-y: auto;
+    box-shadow: 2px 0 12px rgba(0,0,0,0.15);
+}
+.sidebar::-webkit-scrollbar { width: 6px; }
+.sidebar::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.15); border-radius: 10px; }
+
+.sidebar-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 48px 22px 26px 22px;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+.sidebar-logo {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #4facfe, #2196F3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 21px;
+    flex-shrink: 0;
+    box-shadow: 0 4px 10px rgba(33,150,243,0.4);
+}
+.sidebar-brand { display: flex; flex-direction: column; line-height: 1.35; }
+.brand-title { font-size: 17px; font-weight: 700; color: white; letter-spacing: 0.2px; }
+.brand-subtitle { font-size: 11px; color: #7d93a8; letter-spacing: 0.3px; }
+
+.sidebar-links { display: flex; flex-direction: column; padding: 20px 14px; flex-grow: 1; }
+.sidebar-section-label {
+    font-size: 10.5px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #5f7183;
+    padding: 4px 12px 12px 12px;
+    font-weight: 700;
+}
+.sidebar-links a {
+    color: #c3d0dd;
+    text-decoration: none;
+    padding: 12px 14px;
+    border-radius: 10px;
+    transition: background 0.18s, color 0.18s, transform 0.18s;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 14.5px;
+    font-weight: 500;
+    margin-bottom: 6px;
+}
+.sidebar-links a:hover { background: rgba(255,255,255,0.07); color: white; transform: translateX(3px); }
+.sidebar-links a.active {
+    background: linear-gradient(135deg, #4facfe, #2196F3);
+    color: white;
+    font-weight: 700;
+    box-shadow: 0 4px 14px rgba(33,150,243,0.4);
+}
+.icon {
+    font-size: 16px;
+    width: 30px;
+    height: 30px;
+    border-radius: 8px;
+    background: rgba(255,255,255,0.06);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+.sidebar-links a.active .icon { background: rgba(255,255,255,0.2); }
+
+.sidebar-footer { padding: 18px 20px; border-top: 1px solid rgba(255,255,255,0.08); }
+.sidebar-user { display: flex; align-items: center; gap: 11px; }
+.sidebar-avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #34495e, #2c3e50);
+    border: 2px solid rgba(255,255,255,0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    font-weight: 700;
+    flex-shrink: 0;
+}
+.sidebar-username { font-size: 13.5px; font-weight: 700; color: white; }
+.sidebar-logout { font-size: 11.5px; color: #ff8a80; text-decoration: none; font-weight: 600; }
+.sidebar-logout:hover { text-decoration: underline; }
+
+/* Top bar */
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    padding: 14px 30px;
+    border-bottom: 1px solid #e0e0e0;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 900;
+}
+.topbar-search { display: flex; gap: 8px; }
+.topbar-search input[type="text"] {
+    width: 280px;
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-top: 0;
+}
+.topbar-search button {
+    margin-top: 0;
+    padding: 8px 16px;
+    background: #2196F3;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.topbar-search button:hover { background: #1976D2; }
+.topbar-user { display: flex; align-items: center; gap: 15px; font-size: 14px; }
+.logout-link { color: #e74c3c; text-decoration: none; font-weight: bold; }
+.logout-link:hover { text-decoration: underline; }
+.search-info { background: #eef7ff; padding: 8px 12px; border-radius: 4px; margin-bottom: 10px; font-size: 14px; }
